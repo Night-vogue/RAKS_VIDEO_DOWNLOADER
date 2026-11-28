@@ -1,0 +1,4 @@
+backend/downloads/*
+backend/cookies.txt
+backend/history.json
+__pycache__/
